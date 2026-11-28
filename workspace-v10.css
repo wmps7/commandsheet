@@ -44,3 +44,5 @@ body{background:#f0f3f5}header{background:#193d46;border-bottom:0;padding:20px 2
 @media(min-width:701px) and (max-width:1100px){.buildergrid[data-columns="1"]{grid-template-columns:1fr}.buildergrid:not([data-columns="1"])>.modulecard:nth-child(2n+1):last-child{grid-column:1/-1}}
 @media(max-width:700px){.builder{padding:12px}.modulehead{min-height:0}.modulepreview{grid-template-columns:1fr}.modulemetric strong{font-size:20px}.modulebody{padding:15px}.builderfields{grid-template-columns:1fr}.modulecontrols button{font-size:14px}.builderactions button{width:100%}}
 .moduleactionrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:2px 0}.moduleactionrow button{min-height:40px;padding:9px 14px;flex:0 1 auto;font-size:14px}.modulemetric strong{overflow-wrap:anywhere}
+
+.topnav .analyst-link{display:inline-flex;align-items:center;padding:9px 14px;color:#193d46;font-size:14px;font-weight:650;text-decoration:none;border:1px solid #c6d9da;border-radius:5px;background:#edf5f5}.topnav .analyst-link:hover{background:#d9eeed}
